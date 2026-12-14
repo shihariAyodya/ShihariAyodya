@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F75C9E&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B+I'm+Shihari+Ayodya;Information+Systems+Undergraduate;Web+Developer+%7C+Data+Analytics+Learner;Crochet+Brand+Owner+%F0%9F%A7%B6" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=A3B8CC&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B+I'm+Shihari+Ayodya;Information+Systems+Undergraduate;Web+Developer+%7C+Data+Analytics+Learner;Crochet+Brand+Owner+%F0%9F%A7%B6" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=ShihariAyodya&color=ff69b4&style=flat-square&label=Profile+Views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=ShihariAyodya&color=A3B8CC&style=flat-square&label=Profile+Views" alt="Profile views" />
 <br/>
-<a href="https://shihari.vercel.app/"><img src="https://img.shields.io/badge/🌸_Visit_My_Portfolio-F75C9E?style=for-the-badge" /></a>
+<a href="https://shihari.vercel.app/"><img src="https://img.shields.io/badge/🌸_Visit_My_Portfolio-A3B8CC?style=for-the-badge&labelColor=1C2530" /></a>
 
 </div>
 
@@ -33,9 +33,9 @@
 
 <img src="https://skillicons.dev/icons?i=figma,git,github,vercel,vscode&theme=dark" />
 <br/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+<img src="https://img.shields.io/badge/📊_Power%20BI-1C2530?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🎨_Canva-1C2530?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Google%20Colab-1C2530?style=for-the-badge&logo=googlecolab&logoColor=A3B8CC" />
 
 ---
 
@@ -45,13 +45,13 @@
 
 | | Project | Description | Tech Stack | Status |
 |:-:|---|---|---|:-:|
-| 🐾 | **[PetCare.lk](LINK)** | Full-stack pet care platform with adoption services, a lost-and-found registry and a veterinary directory | ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) | ![Ongoing](https://img.shields.io/badge/-Ongoing-orange?style=flat-square) |
-| 🎓 | **[Scholar Track](LINK)** | Full-stack student task management app | ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=flat-square) |
-| 🧶 | **[Crochet Web Page](LINK)**<br/>[🔗 Live site](https://www.shizelle.lk/) | Live website for my crochet fashion brand ✨ | ![Web](https://img.shields.io/badge/-Web-E34F26?style=flat-square&logo=html5&logoColor=white) | ![Live](https://img.shields.io/badge/-Live-blueviolet?style=flat-square) |
-| 🗓️ | **[Daily Planner](LINK)**<br/>[🔗 Live demo](LINK) | Productivity app for planning study hours, crochet time, tasks and internship applications | ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![LocalStorage](https://img.shields.io/badge/-LocalStorage-555555?style=flat-square) | ![Live](https://img.shields.io/badge/-Live-blueviolet?style=flat-square) |
-| 📊 | **[Retail Sales Dashboard](LINK)** | Interactive dashboard analyzing retail store performance | ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) | ![Ongoing](https://img.shields.io/badge/-Ongoing-orange?style=flat-square) |
-| 🍕 | **[Pizza Sales Dashboard](LINK)** | Visualizes pizza sales trends, revenue and product performance | ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=flat-square) |
-| 🧮 | **[Crochet Pricing Calculator](LINK)** | Calculates fair prices for crochet items from materials, time and labor | ![Web](https://img.shields.io/badge/-Web-E34F26?style=flat-square&logo=html5&logoColor=white) | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=flat-square) |
+| 🐾 | **[PetCare.lk](LINK)** | Full-stack pet care platform with adoption services, a lost-and-found registry and a veterinary directory | ![React](https://img.shields.io/badge/-React-1C2530?style=flat-square&logo=react&logoColor=A3B8CC) | ![Ongoing](https://img.shields.io/badge/-Ongoing-6F859B?style=flat-square) |
+| 🎓 | **[Scholar Track](LINK)** | Full-stack student task management app | ![React](https://img.shields.io/badge/-React-1C2530?style=flat-square&logo=react&logoColor=A3B8CC) ![Flask](https://img.shields.io/badge/-Flask-1C2530?style=flat-square&logo=flask&logoColor=A3B8CC) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-1C2530?style=flat-square&logo=postgresql&logoColor=A3B8CC) | ![Completed](https://img.shields.io/badge/-Completed-A3B8CC?style=flat-square) |
+| 🧶 | **[Crochet Web Page](LINK)**<br/>[🔗 Live site](https://www.shizelle.lk/) | Live website for my crochet fashion brand ✨ | ![Web](https://img.shields.io/badge/-Web-1C2530?style=flat-square&logo=html5&logoColor=A3B8CC) | ![Live](https://img.shields.io/badge/-Live-D6E2EC?style=flat-square) |
+| 🗓️ | **[Daily Planner](LINK)**<br/>[🔗 Live demo](LINK) | Productivity app for planning study hours, crochet time, tasks and internship applications | ![React](https://img.shields.io/badge/-React-1C2530?style=flat-square&logo=react&logoColor=A3B8CC) ![Vite](https://img.shields.io/badge/-Vite-1C2530?style=flat-square&logo=vite&logoColor=A3B8CC) ![LocalStorage](https://img.shields.io/badge/-LocalStorage-1C2530?style=flat-square) | ![Live](https://img.shields.io/badge/-Live-D6E2EC?style=flat-square) |
+| 📊 | **[Retail Sales Dashboard](LINK)** | Interactive dashboard analyzing retail store performance | ![Power BI](https://img.shields.io/badge/-📊_Power%20BI-1C2530?style=flat-square) | ![Ongoing](https://img.shields.io/badge/-Ongoing-6F859B?style=flat-square) |
+| 🍕 | **[Pizza Sales Dashboard](LINK)** | Visualizes pizza sales trends, revenue and product performance | ![Power BI](https://img.shields.io/badge/-📊_Power%20BI-1C2530?style=flat-square) | ![Completed](https://img.shields.io/badge/-Completed-A3B8CC?style=flat-square) |
+| 🧮 | **[Crochet Pricing Calculator](LINK)** | Calculates fair prices for crochet items from materials, time and labor | ![Web](https://img.shields.io/badge/-Web-1C2530?style=flat-square&logo=html5&logoColor=A3B8CC) | ![Completed](https://img.shields.io/badge/-Completed-A3B8CC?style=flat-square) |
 
 </div>
 
@@ -61,12 +61,12 @@
 
 ### 📖 Currently Learning
 
-![ReactJS](https://img.shields.io/badge/ReactJS-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![ReactJS](https://img.shields.io/badge/ReactJS-1C2530?style=flat-square&logo=react&logoColor=A3B8CC)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-1C2530?style=flat-square&logo=tailwindcss&logoColor=A3B8CC)
+![Python](https://img.shields.io/badge/Python-1C2530?style=flat-square&logo=python&logoColor=A3B8CC)
+![MySQL](https://img.shields.io/badge/MySQL-1C2530?style=flat-square&logo=mysql&logoColor=A3B8CC)
+![Power BI](https://img.shields.io/badge/📊_Power%20BI-1C2530?style=flat-square)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-1C2530?style=flat-square&logo=googlecolab&logoColor=A3B8CC)
 
 🚀 **Next:** Expanding my crochet website, practicing more web development, and learning more data analysis tools.
 
@@ -76,10 +76,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShihariAyodya&show_icons=true&theme=radical&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShihariAyodya&layout=compact&theme=radical&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShihariAyodya&show_icons=true&bg_color=1C2530&title_color=A3B8CC&text_color=D6E2EC&icon_color=8FA9C2&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShihariAyodya&layout=compact&bg_color=1C2530&title_color=A3B8CC&text_color=D6E2EC&icon_color=8FA9C2&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=ShihariAyodya&theme=radical&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=ShihariAyodya&background=1C2530&ring=A3B8CC&fire=A3B8CC&currStreakNum=D6E2EC&currStreakLabel=A3B8CC&sideNums=A3B8CC&sideLabels=8FA9C2&dates=9AA8B6&stroke=3A4654&hide_border=true" />
 
 </div>
 
@@ -87,9 +87,9 @@
 
 ### 🌐 Connect with Me
 
-<a href="mailto:shihariayodya@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="LINKEDIN_LINK"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://shihari.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="mailto:shihariayodya@gmail.com"><img src="https://img.shields.io/badge/Gmail-1C2530?style=for-the-badge&logo=gmail&logoColor=A3B8CC" /></a>
+<a href="LINKEDIN_LINK"><img src="https://img.shields.io/badge/LinkedIn-1C2530?style=for-the-badge&logo=linkedin&logoColor=A3B8CC" /></a>
+<a href="https://shihari.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1C2530?style=for-the-badge&logo=vercel&logoColor=A3B8CC" /></a>
 
 <div align="center">
 
