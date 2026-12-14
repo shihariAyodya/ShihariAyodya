@@ -27,7 +27,7 @@
 
 **☕ Programming & Databases**
 
-<img src="https://skillicons.dev/icons?i=java,c,python,flask,mysql,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,c,python,nodejs,express,flask,mysql,postgres,supabase&theme=dark" />
 
 **🛠️ Tools**
 
@@ -45,7 +45,7 @@
 
 | | Project | Description | Tech Stack | Status |
 |:-:|---|---|---|:-:|
-| 🐾 | **[PetCare.lk](LINK)** | Full-stack pet care platform with adoption services, a lost-and-found registry and a veterinary directory | ![React](https://img.shields.io/badge/-React-1C2530?style=flat-square&logo=react&logoColor=A3B8CC) | ![Ongoing](https://img.shields.io/badge/-Ongoing-6F859B?style=flat-square) |
+| 🐾 | **[PetCare.lk](LINK)** | Full-stack pet care platform with adoption services, a lost-and-found registry, a veterinary directory and an AI-powered chatbot | ![React](https://img.shields.io/badge/-React-1C2530?style=flat-square&logo=react&logoColor=A3B8CC) ![Vite](https://img.shields.io/badge/-Vite-1C2530?style=flat-square&logo=vite&logoColor=A3B8CC) ![Node.js](https://img.shields.io/badge/-Node.js-1C2530?style=flat-square&logo=nodedotjs&logoColor=A3B8CC) ![Express](https://img.shields.io/badge/-Express-1C2530?style=flat-square&logo=express&logoColor=A3B8CC) ![Supabase](https://img.shields.io/badge/-Supabase-1C2530?style=flat-square&logo=supabase&logoColor=A3B8CC) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-1C2530?style=flat-square&logo=postgresql&logoColor=A3B8CC) ![🤖_Groq AI](https://img.shields.io/badge/-🤖_Groq%20AI-1C2530?style=flat-square) | ![Ongoing](https://img.shields.io/badge/-Ongoing-6F859B?style=flat-square) |
 | 🎓 | **[Scholar Track](LINK)** | Full-stack student task management app | ![React](https://img.shields.io/badge/-React-1C2530?style=flat-square&logo=react&logoColor=A3B8CC) ![Flask](https://img.shields.io/badge/-Flask-1C2530?style=flat-square&logo=flask&logoColor=A3B8CC) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-1C2530?style=flat-square&logo=postgresql&logoColor=A3B8CC) | ![Completed](https://img.shields.io/badge/-Completed-A3B8CC?style=flat-square) |
 | 🧶 | **[Crochet Web Page](LINK)**<br/>[🔗 Live site](https://www.shizelle.lk/) | Live website for my crochet fashion brand ✨ | ![Web](https://img.shields.io/badge/-Web-1C2530?style=flat-square&logo=html5&logoColor=A3B8CC) | ![Live](https://img.shields.io/badge/-Live-D6E2EC?style=flat-square) |
 | 🗓️ | **[Daily Planner](LINK)**<br/>[🔗 Live demo](LINK) | Productivity app for planning study hours, crochet time, tasks and internship applications | ![React](https://img.shields.io/badge/-React-1C2530?style=flat-square&logo=react&logoColor=A3B8CC) ![Vite](https://img.shields.io/badge/-Vite-1C2530?style=flat-square&logo=vite&logoColor=A3B8CC) ![LocalStorage](https://img.shields.io/badge/-LocalStorage-1C2530?style=flat-square) | ![Live](https://img.shields.io/badge/-Live-D6E2EC?style=flat-square) |
